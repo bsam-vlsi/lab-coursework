@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Mon Dec 14 16:17:38 2026
+[*]
+[dumpfile] "/home/lab-user/chipcraft/lab-02/verilator_lab_project/mux4x1_dataflow/obj_dir/mux4x1_dataflow.vcd"
+[dumpfile_mtime] "Mon Dec 14 16:13:35 2026"
+[dumpfile_size] 428
+[savefile] "/home/lab-user/chipcraft/lab-02/verilator_lab_project/results/mux4x1-dataflow.gtkw"
+[timestart] 0
+[size] 841 597
+[pos] -1 -1
+*-14.048962 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] mux4x1_dataflow_tb.
+[sst_width] 205
+[signals_width] 86
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@22
+mux4x1_dataflow_tb.uut.in[3:0]
+@28
+mux4x1_dataflow_tb.uut.out
+mux4x1_dataflow_tb.uut.sel[1:0]
+[pattern_trace] 1
+[pattern_trace] 0
